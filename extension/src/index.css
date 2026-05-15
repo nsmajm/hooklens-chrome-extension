@@ -1,0 +1,84 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+/* ── Light theme ── */
+:root {
+  --bg: 255 255 255;
+  --bg-subtle: 248 250 252;
+  --bg-muted: 241 245 249;
+  --border: 226 232 240;
+  --border-subtle: 241 245 249;
+  --text: 15 23 42;
+  --text-muted: 100 116 139;
+  --text-faint: 148 163 184;
+  --accent: 99 102 241;
+  --accent-fg: 255 255 255;
+  --accent-subtle: 238 242 255;
+
+  /* JSON syntax */
+  --json-key: 99 102 241;
+  --json-string: 16 185 129;
+  --json-number: 245 158 11;
+  --json-bool: 239 68 68;
+  --json-null: 148 163 184;
+}
+
+/* ── Dark theme ── */
+.dark {
+  --bg: 10 10 15;
+  --bg-subtle: 17 17 27;
+  --bg-muted: 24 24 38;
+  --border: 39 39 60;
+  --border-subtle: 30 30 47;
+  --text: 226 232 240;
+  --text-muted: 148 163 184;
+  --text-faint: 100 116 139;
+  --accent: 129 140 248;
+  --accent-fg: 10 10 15;
+  --accent-subtle: 30 27 75;
+
+  --json-key: 129 140 248;
+  --json-string: 52 211 153;
+  --json-number: 251 191 36;
+  --json-bool: 248 113 113;
+  --json-null: 100 116 139;
+}
+
+* { box-sizing: border-box; }
+
+body {
+  margin: 0;
+  font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif;
+  background: rgb(var(--bg));
+  color: rgb(var(--text));
+  -webkit-font-smoothing: antialiased;
+  font-size: 13px;
+}
+
+/* ── Scrollbar ── */
+::-webkit-scrollbar { width: 4px; height: 4px; }
+::-webkit-scrollbar-track { background: transparent; }
+::-webkit-scrollbar-thumb { background: rgb(var(--border)); border-radius: 99px; }
+
+/* ── Pulse animation for live dot ── */
+@keyframes ping-once {
+  0%   { transform: scale(1);   opacity: 1; }
+  70%  { transform: scale(2.2); opacity: 0; }
+  100% { transform: scale(2.2); opacity: 0; }
+}
+
+@keyframes slide-in {
+  from { opacity: 0; transform: translateX(-6px); }
+  to   { opacity: 1; transform: translateX(0); }
+}
+
+.animate-slide-in { animation: slide-in 0.18s ease-out forwards; }
+
+/* ── JSON syntax classes ── */
+.json-key    { color: rgb(var(--json-key)); }
+.json-string { color: rgb(var(--json-string)); }
+.json-number { color: rgb(var(--json-number)); }
+.json-bool   { color: rgb(var(--json-bool)); font-weight: 600; }
+.json-null   { color: rgb(var(--json-null)); font-style: italic; }
+.json-punct  { color: rgb(var(--text-muted)); }

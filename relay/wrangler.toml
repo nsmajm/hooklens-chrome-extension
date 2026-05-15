@@ -1,0 +1,13 @@
+name = "webhook-inspector-relay"
+main = "src/index.ts"
+compatibility_date = "2024-09-23"
+compatibility_flags = ["nodejs_compat"]
+
+[durable_objects]
+bindings = [
+  { name = "CHANNEL", class_name = "Channel" }
+]
+
+[[migrations]]
+tag = "v1"
+new_sqlite_classes = ["Channel"]

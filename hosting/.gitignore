@@ -1,0 +1,3 @@
+# Never commit the signing key to a public repo
+hooklens.pem
+webhook-inspector.pem

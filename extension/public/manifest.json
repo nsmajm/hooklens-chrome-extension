@@ -1,0 +1,47 @@
+{
+  "manifest_version": 3,
+  "name": "HookLens",
+  "version": "1.0.0",
+  "description": "Inspect incoming webhooks in real-time. Powered by a Cloudflare relay.",
+  "update_url": "https://nsmajm.github.io/hooklens-extension/update.xml",
+  "permissions": ["storage", "notifications", "clipboardWrite", "alarms", "tabs", "windows"],
+  "content_scripts": [
+    {
+      "matches": ["http://localhost/*", "http://127.0.0.1/*", "https://*/*", "http://*/*"],
+      "js": ["content/index.js", "content/autofill.js"],
+      "run_at": "document_idle"
+    }
+  ],
+  "host_permissions": [
+    "https://*.workers.dev/*",
+    "http://localhost/*",
+    "http://127.0.0.1/*"
+  ],
+  "background": {
+    "service_worker": "background/service-worker.js",
+    "type": "module"
+  },
+  "action": {
+    "default_popup": "popup.html",
+    "default_icon": {
+      "16": "icons/icon16.png",
+      "48": "icons/icon48.png",
+      "128": "icons/icon128.png"
+    }
+  },
+  "web_accessible_resources": [
+    {
+      "resources": ["panel.html", "embedded.html", "assets/*", "icons/*"],
+      "matches": ["<all_urls>"]
+    }
+  ],
+  "options_ui": {
+    "page": "options.html",
+    "open_in_tab": true
+  },
+  "icons": {
+    "16": "icons/icon16.png",
+    "48": "icons/icon48.png",
+    "128": "icons/icon128.png"
+  }
+}

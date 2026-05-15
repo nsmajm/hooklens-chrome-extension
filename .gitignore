@@ -1,0 +1,29 @@
+# Dependencies
+node_modules/
+
+# Extension build artifacts
+extension/dist/
+extension/dist.crx
+extension/dist.pem
+
+# Cloudflare Worker / relay
+relay/dist/
+relay/.wrangler/
+
+# Hosting / native-host build output
+hosting/dist/
+native-host/dist/
+native-host/build/
+
+# Logs
+*.log
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+
+# OS / editor
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/
+*.swp

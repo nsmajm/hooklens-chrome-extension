@@ -1,0 +1,21 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 128 128" width="128" height="128">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#6366F1"/>
+      <stop offset="100%" stop-color="#06B6D4"/>
+    </linearGradient>
+  </defs>
+  <rect width="128" height="128" rx="28" ry="28" fill="url(#bg)"/>
+  <g fill="none" stroke="#FFFFFF" stroke-linecap="round" stroke-linejoin="round">
+    <!-- H -->
+    <path d="M30 34 L30 94" stroke-width="10"/>
+    <path d="M62 34 L62 94" stroke-width="10"/>
+    <path d="M30 64 L62 64" stroke-width="10"/>
+    <!-- L with lens dot at the foot -->
+    <path d="M78 34 L78 94" stroke-width="10"/>
+    <path d="M78 94 L100 94" stroke-width="10"/>
+  </g>
+  <!-- Lens aperture accent -->
+  <circle cx="100" cy="40" r="8" fill="none" stroke="#FFFFFF" stroke-width="4" opacity="0.9"/>
+  <circle cx="100" cy="40" r="2.5" fill="#FFFFFF"/>
+</svg>

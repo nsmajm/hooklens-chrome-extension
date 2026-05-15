@@ -1,0 +1,7 @@
+Windows Registry Editor Version 5.00
+
+; Run this on each Windows machine that should auto-install HookLens.
+; Double-click the .reg file and accept the prompt, then relaunch Chrome.
+
+[HKEY_LOCAL_MACHINE\SOFTWARE\Policies\Google\Chrome\ExtensionInstallForcelist]
+"1"="EXTENSION_ID_PLACEHOLDER;https://nsmajm.github.io/hooklens-extension/update.xml"
