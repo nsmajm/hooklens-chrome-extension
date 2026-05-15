@@ -11,7 +11,7 @@ force-install extensions from a private URL. Once the policy is set, Chrome
 installs the extension silently and keeps it updated automatically.
 
 ```
-GitHub Pages (hooklens-extension repo, /hosting folder)
+GitHub Pages (hooklens-chrome-extension repo, /hosting folder)
         ↓  hosts hooklens.crx + update.xml
 Chrome policy on each machine  →  Chrome polls update.xml  →  auto-installs
 ```
@@ -34,12 +34,12 @@ The first run will:
 
 ### 2. Enable GitHub Pages
 
-In the `hooklens-extension` repo on GitHub:
+In the `hooklens-chrome-extension` repo on GitHub:
 
 **Settings → Pages → Source:** `main` branch, folder: `/hosting`.
 
 Your update URL will be:
-`https://nsmajm.github.io/hooklens-extension/update.xml`
+`https://nsmajm.github.io/hooklens-chrome-extension/update.xml`
 
 ### 3. Get the extension ID
 
@@ -56,7 +56,7 @@ Replace `EXTENSION_ID_PLACEHOLDER` in:
 - `hosting/set-policy-mac.sh`
 - `hosting/set-policy-windows.reg`
 
-The hosting URLs are already set to `nsmajm.github.io/hooklens-extension`.
+The hosting URLs are already set to `nsmajm.github.io/hooklens-chrome-extension`.
 
 Then commit and push.
 

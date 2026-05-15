@@ -89,7 +89,7 @@ Side Panel picks up the new build immediately.
 ## Project Structure
 
 ```
-hooklens-extension/
+hooklens-chrome-extension/
 ├── extension/      Chrome Extension (Manifest V3, React 19 + Vite + Tailwind)
 │   ├── src/
 │   │   ├── background/   Service worker — WebSocket + keep-alive alarm

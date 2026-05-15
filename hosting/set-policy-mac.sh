@@ -3,7 +3,7 @@
 # Requires sudo. After running, relaunch Chrome — extension installs automatically.
 
 EXTENSION_ID="EXTENSION_ID_PLACEHOLDER"
-UPDATE_URL="https://nsmajm.github.io/hooklens-extension/update.xml"
+UPDATE_URL="https://nsmajm.github.io/hooklens-chrome-extension/update.xml"
 
 PLIST="/Library/Managed Preferences/com.google.Chrome.plist"
 

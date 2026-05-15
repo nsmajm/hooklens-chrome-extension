@@ -3,7 +3,7 @@
   "name": "HookLens",
   "version": "1.0.0",
   "description": "Inspect incoming webhooks in real-time. Powered by a Cloudflare relay.",
-  "update_url": "https://nsmajm.github.io/hooklens-extension/update.xml",
+  "update_url": "https://nsmajm.github.io/hooklens-chrome-extension/update.xml",
   "permissions": ["storage", "notifications", "clipboardWrite", "alarms", "tabs", "windows"],
   "content_scripts": [
     {
