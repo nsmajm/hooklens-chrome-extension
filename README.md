@@ -123,5 +123,5 @@ Chrome Web Store, no Developer Mode banner.
 
 ## License
 
-MIT
+MIT. See [LICENSE](LICENSE).
 
